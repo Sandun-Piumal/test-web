@@ -210,3 +210,7 @@ details.faq p{margin:0 0 16px;color:var(--mut)}
 
 @media(prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}}
 @media print{.site-header,.site-footer,.to-top,.cta{display:none}}
+
+.hero-art .ic{width:min(150px,30vw)}
+.hero-art .ic+.ic{margin-left:-34px}
+.hero-art .a3{transform:rotate(-4deg) translate(-6px,-20px)}
